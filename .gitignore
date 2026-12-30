@@ -1,0 +1,35 @@
+### Morphe
+# Private key that signs the patches file
+morphe-signing.key
+
+### Local inputs and outputs
+# Source APKs are not published
+resource/
+# Build results and reports
+patched/
+# Local toolchain (morphy-creator, apktool, jadx, Morphe Desktop)
+toolchain/
+# Scratch directories
+morphy-output/
+plugin-x/
+
+### Gradle
+.gradle
+.kotlin
+**/build/
+!src/**/build/
+local.properties
+
+### IDE
+.idea/
+*.iml
+.vscode/
+
+### Node
+node_modules/
+
+### Misc
+*.log
+*.apk
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
