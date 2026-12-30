@@ -27,8 +27,9 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
-        with:
-          packages: 'platforms;android-37 build-tools;37.0.0 platform-tools'
+
+      - name: Accept Android SDK licenses
+        run: yes | sdkmanager --licenses > /dev/null
 
       - name: Build
         run: ./gradlew :patches:buildAndroid :patches:generatePatchesList --no-daemon --console=plain
