@@ -1,7 +1,8 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-30T15:06:26",
+  "description": "AvPlay 2.3.4 patches: remove ads, remove app recommendations, disable telemetry.",
+  "download_url": "https://github.com/youkk425/morphe-apk/releases/download/v0.0.1/patches-0.0.1.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "0.0.1",
+  "page_url": "https://github.com/youkk425/morphe-apk/releases/tag/v0.0.1"
 }
